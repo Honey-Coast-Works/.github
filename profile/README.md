@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://honeycoastworks.com"><img src="assets/hero.png" alt="Honey Coast Works: Cleaning and Maintenance. Homes and vacation rentals, polished and looked after across Clearwater and Pinellas County." width="100%"></a>
+  <a href="https://honeycoastworks.com"><img src="assets/hero-2.png" alt="Honey Coast Works: Cleaning and Maintenance. Homes and vacation rentals, polished and looked after across Clearwater and Pinellas County." width="100%"></a>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 The business is owned by **Rob Cibene**, who has **over 15 years** in the cleaning and home care industry. Together with his team, Rob cleans and maintains **hundreds of homes**, from high-turnover vacation rentals to private residences.
 
-<p align="center"><a href="https://honeycoastworks.com/services/"><img src="assets/services.png" alt="What we do: basic clean, deep clean, vacation rental turnovers, clean-outs and annual cleans, handyman work, pool service and groundskeeping." width="100%"></a></p>
+<p align="center"><a href="https://honeycoastworks.com/services/"><img src="assets/services-2.png" alt="What we do: basic clean, deep clean, vacation rental turnovers, clean-outs and annual cleans, handyman work, pool service and groundskeeping." width="100%"></a></p>
 
 ## 🧹 Services in detail
 
@@ -44,5 +44,5 @@ See every detail on **[honeycoastworks.com/services](https://honeycoastworks.com
 
 ---
 
-<p align="center"><a href="https://honeycoastworks.com"><img src="assets/footer.png" alt="Honey Coast Works, Cleaning and Maintenance. honeycoastworks.com, busybees@honeycoastworks.com" width="100%"></a></p>
+<p align="center"><a href="https://honeycoastworks.com"><img src="assets/footer-2.png" alt="Honey Coast Works, Cleaning and Maintenance. honeycoastworks.com, busybees@honeycoastworks.com" width="100%"></a></p>
 <p align="center"><sub>Made with honey in Florida 🐝</sub></p>
