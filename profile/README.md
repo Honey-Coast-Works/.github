@@ -16,7 +16,7 @@ The business is owned by **Rob Cibene**, who has **over 15 years** in the cleani
 
 <p align="center"><a href="https://honeycoastworks.com/services/"><img src="assets/services.png" alt="What we do: basic clean, deep clean, vacation rental turnovers, clean-outs and annual cleans, handyman work, pool service and groundskeeping." width="100%"></a></p>
 
-## 🧹 What we do
+## 🧹 Services in detail
 
 | Service | What it covers | Pricing |
 |---|---|---|
